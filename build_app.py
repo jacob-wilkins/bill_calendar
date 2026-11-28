@@ -81,11 +81,8 @@ def main():
         but its not important sisnce this is just for me
     """
 
-    cmd = [sys.executable, "-m", "PyInstaller", "--noconfirm", "--clean",
-           "--windowed", "--name", NAME]
-    if sys.platform != "darwin":
-        cmd.append("--onefile")
-    cmd.append("bill_calendar.py")
+    cmd = [sys.executable, "-m", "PyInstaller", "--onefile", "--noconfirm", 
+           "--clean", "--windowed", "--name", NAME, "bill_calendar.py"]
     
     run(cmd)
 
