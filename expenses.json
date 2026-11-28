@@ -1,0 +1,33 @@
+{
+    "theme": "dark",
+    "palette": "teal",
+    "balance": 1000,
+    "items": [
+        {
+            "type": "Paycheck",
+            "name": "TEST",
+            "amount": 1000,
+            "date": "2026-11-27",
+            "frequency": "Every 2 Weeks",
+            "id": "b2ec4ef7b652466eaa5690ccd9a30045"
+        },
+        {
+            "type": "Bill",
+            "name": "TEST",
+            "amount": 1000,
+            "date": "2026-11-27",
+            "frequency": "Every 2 Weeks",
+            "id": "b2ec4ef7b652466eaa5690ccd9a30045"
+        },
+        {
+            "type": "Bill",
+            "name": "TEST",
+            "amount": 1000,
+            "date": "2026-11-27",
+            "frequency": "Once",
+            "id": "b2ec4ef7b652466eaa5690ccd9a30045"
+        }
+    ],
+    "history": []
+
+}
